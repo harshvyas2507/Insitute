@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+}
+
+body {
+  background-color: var(--color-slate-50);
+  color: #1e293b;
+  /* slate-800 */
+}
